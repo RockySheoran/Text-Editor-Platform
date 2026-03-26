@@ -1,1 +1,28 @@
-<p>register works!</p>
+<div class="LoginRoot">
+  <div class="header">
+    <h1>Text Editor</h1>
+  </div>
+  <form action="" class="" [formGroup]="form" (ngSubmit)="onSubmit()" novalidate >
+    <div class="fullName">
+      <label for="fullName">fullName:</label>
+      <input type="text" id="fullName" name="fullName" formControlName="fullName" 
+      placeholder="Enter your full name here"
+       />
+    </div>
+    <div class="Email">
+      <label for="email">Email:</label>
+      <input type="text" id="email" name="email" formControlName="email" 
+      placeholder="Enter your Email here"
+       />
+    </div>
+    <div class="password">
+      <label for="password">password:</label>
+      <input type="text" id="password" name="password" formControlName="password" 
+      placeholder="Enter your password here"
+       />
+    </div>
+
+
+  </form>
+
+</div>
